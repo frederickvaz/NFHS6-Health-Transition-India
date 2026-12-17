@@ -7,7 +7,7 @@ authors:
   - family-names: "Vaz"
     given-names: "Frederick"
     affiliation: "Department of Community Medicine, Goa Medical College, Goa, India"
-
+    orcid: "https://orcid.org/YOUR-ORCID-ID"
 version: "1.0.0"
 date-released: "2026-12-17"
 doi: "10.5281/zenodo.25331651"
