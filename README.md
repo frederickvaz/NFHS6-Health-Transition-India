@@ -84,12 +84,46 @@ The frozen CSVs in `reference_results/` record these archived results. These are
 - `logs/reference_comparison.csv`: reference result comparison
 - `logs/package_versions.csv` and `logs/session_info.txt`: execution environment
 
+
 ## Data, licence and citation
 
-The data comprise curated aggregate indicators from the official NFHS-6 (2023–24) India and state/UT fact sheets (IIPS, 2026). The author confirmed redistribution permission for the curated analytical workbook. See [data provenance and reuse](data/README.md) for official source URLs, citation, and rights information. No individual-level survey records are included.
+The data comprise curated aggregate indicators from the official NFHS-6
+(2023–24) India and state/UT fact sheets (IIPS, 2026). The author
+confirmed redistribution permission for the curated analytical workbook.
+See [data provenance and reuse](data/README.md) for official source URLs,
+citation, and rights information. No individual-level survey records
+are included.
 
-The original R software is released under the [MIT licence](LICENSE), as authorised by the author. This code licence does not apply to third-party source data, fact-sheet text or boundary geometry. The optional external boundary file is attributed in [data/spatial/README.md](data/spatial/README.md) and not redistributed.
+The original R software is released under the [MIT licence](LICENSE).
+This code licence does not apply to third-party source data, fact-sheet
+text or boundary geometry. The optional external boundary files are
+attributed in [data/spatial/README.md](data/spatial/README.md) and are
+not redistributed.
 
-Use `CITATION.cff` to cite the software; cite the associated article and the version-specific Zenodo DOI once available. The DOI and repository URL will be added after the actual release. The `.zenodo.json` file describes the planned software archive and explains the separate data rights.
+### Citation and permanent archive
 
-See [release checklist](docs/RELEASE_CHECKLIST.md) for the GitHub and Zenodo deposition steps.
+The verified reproducibility package, including the R scripts,
+analytical dataset, indicator dictionary, computational environment
+specifications and reference results, has been permanently archived
+on Zenodo.
+
+**Recommended citation:**
+
+Vaz F. Mapping Health Transition in India: An Ecological Analysis of
+NFHS-6 State-Level Indicators — R code and analytical data.
+Version v1.0.0. Zenodo; 2026.
+https://doi.org/10.5281/zenodo.25331651
+
+- [Version-specific DOI (v1.0.0)](https://doi.org/10.5281/zenodo.25331651)
+- [Concept DOI (all versions)](https://doi.org/10.5281/zenodo.25331650)
+- [GitHub release v1.0.0](https://github.com/frederickvaz/NFHS6-Health-Transition-India/releases/tag/v1.0.0)
+
+For scientific reproducibility, cite the version-specific DOI
+corresponding to the release used in the analysis.
+
+Machine-readable citation metadata are provided in [CITATION.cff](CITATION.cff).
+The `.zenodo.json` file provides archival metadata and documents the
+separate data rights.
+
+See the [release checklist](docs/RELEASE_CHECKLIST.md) for information
+on the GitHub and Zenodo deposition workflow.
