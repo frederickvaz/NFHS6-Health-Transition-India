@@ -1,7 +1,10 @@
 # Mapping Health Transition in India
 ### An Ecological Analysis of NFHS-6 State-Level Indicators
+# NFHS-6 Health Transition India
 
-**Version 1.0.0 — verified reproducibility package, prepared for GitHub and Zenodo deposition.** The public release and DOI have not yet been created.
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25331650.svg)](https://doi.org/10.5281/zenodo.25331650)
+
+**Version 1.0.0 — verified reproducibility package, prepared for GitHub and Zenodo deposition.** 
 
 The author ran the cleaned statistical pipeline in R 4.6.1. All 24 reference-result comparisons passed. The included `renv.lock` records 207 packages, including dependencies; the author also successfully generated the optional map using the original external boundary files. See [verification report](docs/reference_comparison.csv) and [verification summary](docs/verification_summary.md).
 
