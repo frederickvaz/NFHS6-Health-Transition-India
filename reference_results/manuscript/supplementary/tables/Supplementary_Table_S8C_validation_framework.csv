@@ -1,0 +1,7 @@
+﻿"Criterion","Observed","Threshold","Met"
+"Mean bootstrap Jaccard","0.813","≥0.750","Yes"
+"Minimum bootstrap Jaccard","0.748","≥0.600","Yes"
+"Mean ARI across alternative algorithms","0.498","≥0.500","No"
+"Mean ARI across alternative representations","1.000","≥0.500","Yes"
+"Average silhouette width","0.373","≥0.250","Yes"
+"States/UTs with membership consistency at least 75%","88.6%","≥75.0%","Yes"

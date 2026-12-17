@@ -1,0 +1,36 @@
+cluster,State,Region,representation,method,k,solution_id
+1,Andaman and Nicobar Islands,East,PCA_3PC,kmeans,3,PCA_3PC__kmeans__k3
+1,Arunachal Pradesh,Northeast,PCA_3PC,kmeans,3,PCA_3PC__kmeans__k3
+1,Mizoram,Northeast,PCA_3PC,kmeans,3,PCA_3PC__kmeans__k3
+1,Nagaland,Northeast,PCA_3PC,kmeans,3,PCA_3PC__kmeans__k3
+1,Sikkim,Northeast,PCA_3PC,kmeans,3,PCA_3PC__kmeans__k3
+2,Assam,Northeast,PCA_3PC,kmeans,3,PCA_3PC__kmeans__k3
+2,Bihar,East,PCA_3PC,kmeans,3,PCA_3PC__kmeans__k3
+2,Chhattisgarh,Central,PCA_3PC,kmeans,3,PCA_3PC__kmeans__k3
+2,Dadra and Nagar Haveli and Daman and Diu,West,PCA_3PC,kmeans,3,PCA_3PC__kmeans__k3
+2,Gujarat,West,PCA_3PC,kmeans,3,PCA_3PC__kmeans__k3
+2,Jharkhand,East,PCA_3PC,kmeans,3,PCA_3PC__kmeans__k3
+2,Madhya Pradesh,Central,PCA_3PC,kmeans,3,PCA_3PC__kmeans__k3
+2,Meghalaya,Northeast,PCA_3PC,kmeans,3,PCA_3PC__kmeans__k3
+2,Odisha,East,PCA_3PC,kmeans,3,PCA_3PC__kmeans__k3
+2,Rajasthan,North,PCA_3PC,kmeans,3,PCA_3PC__kmeans__k3
+2,Tripura,Northeast,PCA_3PC,kmeans,3,PCA_3PC__kmeans__k3
+2,Uttar Pradesh,North,PCA_3PC,kmeans,3,PCA_3PC__kmeans__k3
+3,Andhra Pradesh,South,PCA_3PC,kmeans,3,PCA_3PC__kmeans__k3
+3,Chandigarh,North,PCA_3PC,kmeans,3,PCA_3PC__kmeans__k3
+3,Delhi,North,PCA_3PC,kmeans,3,PCA_3PC__kmeans__k3
+3,Goa,West,PCA_3PC,kmeans,3,PCA_3PC__kmeans__k3
+3,Haryana,North,PCA_3PC,kmeans,3,PCA_3PC__kmeans__k3
+3,Himachal Pradesh,North,PCA_3PC,kmeans,3,PCA_3PC__kmeans__k3
+3,Jammu and Kashmir,North,PCA_3PC,kmeans,3,PCA_3PC__kmeans__k3
+3,Karnataka,South,PCA_3PC,kmeans,3,PCA_3PC__kmeans__k3
+3,Kerala,South,PCA_3PC,kmeans,3,PCA_3PC__kmeans__k3
+3,Ladakh,North,PCA_3PC,kmeans,3,PCA_3PC__kmeans__k3
+3,Lakshadweep,West,PCA_3PC,kmeans,3,PCA_3PC__kmeans__k3
+3,Maharashtra,West,PCA_3PC,kmeans,3,PCA_3PC__kmeans__k3
+3,Puducherry,South,PCA_3PC,kmeans,3,PCA_3PC__kmeans__k3
+3,Punjab,North,PCA_3PC,kmeans,3,PCA_3PC__kmeans__k3
+3,Tamil Nadu,South,PCA_3PC,kmeans,3,PCA_3PC__kmeans__k3
+3,Telangana,South,PCA_3PC,kmeans,3,PCA_3PC__kmeans__k3
+3,Uttarakhand,North,PCA_3PC,kmeans,3,PCA_3PC__kmeans__k3
+3,West Bengal,East,PCA_3PC,kmeans,3,PCA_3PC__kmeans__k3

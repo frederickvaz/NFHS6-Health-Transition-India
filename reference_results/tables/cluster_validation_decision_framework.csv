@@ -1,0 +1,7 @@
+criterion,observed_value,suggested_threshold,comparison_rule,favourable
+Mean bootstrap Jaccard,0.8127374815815992,0.75,>=,TRUE
+Minimum bootstrap Jaccard,0.7479071178821178,0.6,>=,TRUE
+Mean ARI across alternative algorithms,0.49822419142134744,0.5,>=,FALSE
+Mean ARI across alternative representations,1,0.5,>=,TRUE
+Average silhouette width,0.37300497091077667,0.25,>=,TRUE
+States/UTs with membership consistency at least 75%,0.8857142857142857,0.75,>=,TRUE

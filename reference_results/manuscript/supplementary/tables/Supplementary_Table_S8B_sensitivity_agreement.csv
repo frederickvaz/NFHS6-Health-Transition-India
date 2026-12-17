@@ -1,0 +1,6 @@
+﻿"Comparison type","Comparison","ARI","Exact agreement (%)"
+"Algorithm","PAM, three PCs","0.322","57.1"
+"Algorithm","Ward hierarchical clustering, three PCs","0.675","88.6"
+"Data representation","K-means, five PCs","1.000","100.0"
+"Data representation","K-means, seven PCs","1.000","100.0"
+"Data representation","K-means, all 30 standardised indicators","1.000","100.0"

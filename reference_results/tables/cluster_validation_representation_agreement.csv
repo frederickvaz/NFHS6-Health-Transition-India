@@ -1,0 +1,5 @@
+reference_solution_id,comparison_solution_id,comparison_representation,is_primary_solution,adjusted_rand_index,exact_membership_agreement,exact_membership_agreement_percent,reference_clusters_observed,candidate_clusters_observed,equal_observed_cluster_count,unmatched_observations_n
+PCA_3PC__kmeans__k3,PCA_3PC__kmeans__k3,PCA_3PC,TRUE,1,1,100,3,3,TRUE,0
+PCA_3PC__kmeans__k3,PCA_5PC__kmeans__k3,PCA_5PC,FALSE,1,1,100,3,3,TRUE,0
+PCA_3PC__kmeans__k3,PCA_7PC__kmeans__k3,PCA_7PC,FALSE,1,1,100,3,3,TRUE,0
+PCA_3PC__kmeans__k3,All_30_Indicators__kmeans__k3,All_30_Indicators,FALSE,1,1,100,3,3,TRUE,0

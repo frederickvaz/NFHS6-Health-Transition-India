@@ -1,0 +1,4 @@
+﻿"Health-transition cluster","Mean Jaccard","Dissolved (n)","Recovered (n)","Interpretation"
+"Behavioural Risk Transition","0.748",307,488,"Moderately stable"
+"Undernutrition Transition","0.828",34,665,"Stable"
+"Advanced Health Transition","0.862",10,745,"Highly stable"

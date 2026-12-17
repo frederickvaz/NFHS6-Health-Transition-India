@@ -1,0 +1,4 @@
+cluster,bootstrap_jaccard,dissolved_count,recovered_count,stability_interpretation
+1,0.7479071178821178,307,488,Moderately stable
+2,0.8281759795759795,34,665,Stable
+3,0.8621293472867002,10,745,Highly stable

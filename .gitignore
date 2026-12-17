@@ -1,0 +1,29 @@
+# Local R / IDE state
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+.Renviron
+.Renviron.*
+.env
+.env.*
+.DS_Store
+Thumbs.db
+~$*
+*.zip
+
+# Generated and transient outputs
+/outputs/
+/logs/
+/data/processed/
+/outputs_backup_*/
+/renv/library/
+/renv/staging/
+/renv/cache/
+/renv/local/
+# Boundary rights not yet established; keep local geometry untracked.
+/data/spatial/*
+!/data/spatial/README.md
+!/data/spatial/boundary_checksums_sha256.txt
+
+# Input workbook, dictionary and reference_results intentionally tracked.

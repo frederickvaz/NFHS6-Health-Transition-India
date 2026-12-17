@@ -1,0 +1,31 @@
+Domain,Higher value indicates,Indicator,PC1,PC2,PC3,Dominant principal component
+Health system access,Better health / greater coverage,Households with health insurance or financing coverage,-0.059,0.061,-0.039,PC2
+Social development,Better health / greater coverage,Females aged ≥6 years who ever attended school,0.171,-0.11,0.237,PC3
+Digital inclusion,Better health / greater coverage,Women who have ever used the internet,0.163,-0.111,0.267,PC3
+Digital inclusion,Better health / greater coverage,Women with a mobile phone they themselves use,0.221,-0.241,0.168,PC2
+Financial inclusion,Better health / greater coverage,Women with a bank or savings account they themselves use,0.109,0.04,-0.324,PC3
+Women's empowerment,Better health / greater coverage,Currently married women participating in three household decisions,0.107,-0.154,0.109,PC2
+Fertility,Neutral,Total fertility rate,-0.228,0.101,0.256,PC3
+Family planning,Better health / greater coverage,Modern contraceptive use,0.082,0.119,-0.29,PC3
+Family planning,Worse health / higher risk,Unmet need for family planning,-0.192,-0.086,0.133,PC1
+Maternal health,Better health / greater coverage,Mothers with ≥4 antenatal care visits,0.162,0.216,0.168,PC2
+Maternal health,Better health / greater coverage,Institutional births,0.208,0.229,-0.076,PC2
+Maternal health,Neutral,Caesarean births,0.237,0.188,-0.047,PC1
+Child health,Better health / greater coverage,Children age 12–23 months fully vaccinated,0.172,0.199,0.009,PC2
+Child feeding,Better health / greater coverage,Exclusive breastfeeding among children under 6 months,0.09,0.145,-0.263,PC3
+Child nutrition,Worse health / higher risk,Stunting among children under 5 years,-0.247,0.043,0.146,PC1
+Child nutrition,Worse health / higher risk,Wasting among children under 5 years,-0.115,0.192,-0.286,PC3
+Child nutrition,Worse health / higher risk,Underweight among children under 5 years,-0.212,0.239,-0.063,PC2
+Child nutrition,Worse health / higher risk,Overweight among children under 5 years,0.109,-0.344,-0.158,PC2
+Adult nutrition,Worse health / higher risk,Women with BMI <18.5 kg/m²,-0.229,0.237,-0.045,PC2
+Adult nutrition,Worse health / higher risk,Men with BMI <18.5 kg/m²,-0.212,0.249,-0.051,PC2
+Adult nutrition,Worse health / higher risk,Women who are overweight or obese,0.278,0.142,0.083,PC1
+Adult nutrition,Worse health / higher risk,Men who are overweight or obese,0.28,0.027,-0.016,PC1
+Non-communicable disease risk,Worse health / higher risk,Women with elevated blood glucose or taking glucose-lowering medication,0.201,0.225,-0.01,PC2
+Non-communicable disease risk,Worse health / higher risk,Men with elevated blood glucose or taking glucose-lowering medication,0.14,0.26,-0.071,PC2
+Non-communicable disease risk,Worse health / higher risk,Women with elevated blood pressure or taking antihypertensive medication,0.257,-0.004,0.018,PC1
+Non-communicable disease risk,Worse health / higher risk,Men with elevated blood pressure or taking antihypertensive medication,0.256,-0.046,-0.051,PC1
+Behavioural risk,Worse health / higher risk,Women age ≥15 years using tobacco,-0.051,-0.251,-0.175,PC2
+Behavioural risk,Worse health / higher risk,Men age ≥15 years using tobacco,-0.169,-0.242,-0.201,PC2
+Behavioural risk,Worse health / higher risk,Women age ≥15 years consuming alcohol,0.043,-0.192,-0.315,PC3
+Behavioural risk,Worse health / higher risk,Men age ≥15 years consuming alcohol,0.033,-0.17,-0.362,PC3

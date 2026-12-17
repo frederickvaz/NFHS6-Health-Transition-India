@@ -1,0 +1,36 @@
+State,Region,primary_cluster,membership_consistency_percent,matching_solutions_n,solutions_compared_n,PCA_5PC__kmeans__k3,PCA_7PC__kmeans__k3,All_30_Indicators__kmeans__k3,PCA_3PC__pam__k3,PCA_3PC__ward_d2__k3
+Dadra and Nagar Haveli and Daman and Diu,West,2,60,3,5,2,2,2,1,3
+Gujarat,West,2,60,3,5,2,2,2,1,3
+Nagaland,Northeast,1,60,3,5,1,1,1,3,2
+Odisha,East,2,60,3,5,2,2,2,1,3
+Andaman and Nicobar Islands,East,1,80,4,5,1,1,1,3,1
+Arunachal Pradesh,Northeast,1,80,4,5,1,1,1,3,1
+Haryana,North,3,80,4,5,3,3,3,1,3
+Karnataka,South,3,80,4,5,3,3,3,1,3
+Maharashtra,West,3,80,4,5,3,3,3,1,3
+Mizoram,Northeast,1,80,4,5,1,1,1,3,1
+Sikkim,Northeast,1,80,4,5,1,1,1,3,1
+Telangana,South,3,80,4,5,3,3,3,1,3
+Tripura,Northeast,2,80,4,5,2,2,2,1,2
+Uttarakhand,North,3,80,4,5,3,3,3,1,3
+West Bengal,East,3,80,4,5,3,3,3,1,3
+Andhra Pradesh,South,3,100,5,5,3,3,3,3,3
+Assam,Northeast,2,100,5,5,2,2,2,2,2
+Bihar,East,2,100,5,5,2,2,2,2,2
+Chandigarh,North,3,100,5,5,3,3,3,3,3
+Chhattisgarh,Central,2,100,5,5,2,2,2,2,2
+Delhi,North,3,100,5,5,3,3,3,3,3
+Goa,West,3,100,5,5,3,3,3,3,3
+Himachal Pradesh,North,3,100,5,5,3,3,3,3,3
+Jammu and Kashmir,North,3,100,5,5,3,3,3,3,3
+Jharkhand,East,2,100,5,5,2,2,2,2,2
+Kerala,South,3,100,5,5,3,3,3,3,3
+Ladakh,North,3,100,5,5,3,3,3,3,3
+Lakshadweep,West,3,100,5,5,3,3,3,3,3
+Madhya Pradesh,Central,2,100,5,5,2,2,2,2,2
+Meghalaya,Northeast,2,100,5,5,2,2,2,2,2
+Puducherry,South,3,100,5,5,3,3,3,3,3
+Punjab,North,3,100,5,5,3,3,3,3,3
+Rajasthan,North,2,100,5,5,2,2,2,2,2
+Tamil Nadu,South,3,100,5,5,3,3,3,3,3
+Uttar Pradesh,North,2,100,5,5,2,2,2,2,2

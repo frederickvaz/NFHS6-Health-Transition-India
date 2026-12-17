@@ -1,0 +1,21 @@
+{
+  "title": "Mapping Health Transition in India: An Ecological Analysis of NFHS-6 State-Level Indicators — R code and analytical data",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Vaz, Frederick",
+      "affiliation": "Department of Community Medicine, Goa Medical College, Goa, India"
+    }
+  ],
+  "description": "Reproducibility software and curated aggregate state/UT-level analytical data for an ecological health-transition analysis of 30 NFHS-6 indicators across 35 Indian states and Union Territories. Includes PCA, primary and sensitivity clustering, cluster validation, reporting scripts, an R dependency lockfile, frozen reference results and a successful 24/24 reference-comparison report. Source: International Institute for Population Sciences (IIPS), National Family Health Survey (NFHS-6), 2023–24: India and State/UT Fact Sheets (2026). The MIT licence applies only to original software/code; it does not license third-party NFHS source data, fact-sheet text, or spatial boundary geometry. The author confirmed that the curated analytical workbook may be redistributed; separate data provenance and rights information is included in data/README.md. The administrative boundary files are not redistributed and must be obtained separately from the attributed source.",
+  "keywords": [
+    "NFHS-6",
+    "India",
+    "health transition",
+    "ecological analysis",
+    "principal component analysis",
+    "cluster analysis",
+    "R"
+  ],
+  "license": "MIT"
+}

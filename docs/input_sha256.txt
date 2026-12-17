@@ -1,0 +1,2 @@
+c78d2ff2cc94fdda33b80ced513ecf012b6ea44d5d092710592bab03e4840792  data/raw/NFHS6_Master_Dataset.xlsx
+b58d1975ed33b08cb9b4ce60d28858af1794cf369345899d3945a7bb6e8e3a0b  data/reference/indicator_dictionary_v2.csv

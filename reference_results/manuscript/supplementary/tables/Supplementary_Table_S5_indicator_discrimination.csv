@@ -1,0 +1,31 @@
+Rank,Domain,Indicator,Higher value indicates,Complete State/UT observations,η²,Effect-size interpretation
+1,Child nutrition,Overweight among children under 5 years,Worse health / higher risk,35,0.711,Large
+2,Behavioural risk,Men age ≥15 years using tobacco,Worse health / higher risk,35,0.684,Large
+3,Adult nutrition,Women with BMI <18.5 kg/m²,Worse health / higher risk,35,0.643,Large
+4,Child nutrition,Underweight among children under 5 years,Worse health / higher risk,35,0.632,Large
+5,Adult nutrition,Men with BMI <18.5 kg/m²,Worse health / higher risk,35,0.6,Large
+6,Digital inclusion,Women with a mobile phone they themselves use,Better health / greater coverage,35,0.571,Large
+7,Adult nutrition,Women who are overweight or obese,Worse health / higher risk,35,0.533,Large
+8,Adult nutrition,Men who are overweight or obese,Worse health / higher risk,35,0.528,Large
+9,Child nutrition,Stunting among children under 5 years,Worse health / higher risk,35,0.458,Large
+10,Maternal health,Mothers with ≥4 antenatal care visits,Better health / greater coverage,35,0.458,Large
+11,Maternal health,Caesarean births,Neutral,35,0.453,Large
+12,Non-communicable disease risk,Men with elevated blood pressure or taking antihypertensive medication,Worse health / higher risk,35,0.42,Large
+13,Non-communicable disease risk,Women with elevated blood pressure or taking antihypertensive medication,Worse health / higher risk,35,0.401,Large
+14,Behavioural risk,Women age ≥15 years using tobacco,Worse health / higher risk,35,0.383,Large
+15,Behavioural risk,Women age ≥15 years consuming alcohol,Worse health / higher risk,35,0.356,Large
+16,Fertility,Total fertility rate,Neutral,35,0.354,Large
+17,Digital inclusion,Women who have ever used the internet,Better health / greater coverage,35,0.316,Large
+18,Child nutrition,Wasting among children under 5 years,Worse health / higher risk,35,0.305,Large
+19,Non-communicable disease risk,Women with elevated blood glucose or taking glucose-lowering medication,Worse health / higher risk,35,0.294,Large
+20,Maternal health,Institutional births,Better health / greater coverage,35,0.281,Large
+21,Family planning,Unmet need for family planning,Worse health / higher risk,35,0.273,Large
+22,Child health,Children age 12–23 months fully vaccinated,Better health / greater coverage,35,0.232,Large
+23,Behavioural risk,Men age ≥15 years consuming alcohol,Worse health / higher risk,35,0.225,Large
+24,Non-communicable disease risk,Men with elevated blood glucose or taking glucose-lowering medication,Worse health / higher risk,35,0.21,Large
+25,Social development,Females aged ≥6 years who ever attended school,Better health / greater coverage,35,0.165,Large
+26,Women's empowerment,Currently married women participating in three household decisions,Better health / greater coverage,35,0.163,Large
+27,Health system access,Households with health insurance or financing coverage,Better health / greater coverage,35,0.106,Moderate
+28,Family planning,Modern contraceptive use,Better health / greater coverage,35,0.096,Moderate
+29,Financial inclusion,Women with a bank or savings account they themselves use,Better health / greater coverage,35,0.056,Small
+30,Child feeding,Exclusive breastfeeding among children under 6 months,Better health / greater coverage,35,0.001,Very small

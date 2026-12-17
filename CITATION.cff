@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software or analytical dataset, please cite the archived release and the associated article."
+title: "Mapping Health Transition in India: An Ecological Analysis of NFHS-6 State-Level Indicators — R code and analytical data"
+type: software
+authors:
+  - family-names: "Vaz"
+    given-names: "Frederick"
+    affiliation: "Department of Community Medicine, Goa Medical College, Goa, India"
+version: "1.0.0"
+license: MIT
+keywords:
+  - NFHS-6
+  - health transition
+  - India
+  - principal component analysis
+  - unsupervised clustering

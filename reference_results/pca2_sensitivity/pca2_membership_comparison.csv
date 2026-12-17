@@ -1,0 +1,36 @@
+"State","PCA3_cluster","PCA2_cluster_original","PCA2_cluster_aligned","PCA3_profile","PCA2_matched_profile","Membership_changed"
+"Andhra Pradesh",3,2,3,"Advanced Health Transition","Advanced Health Transition",FALSE
+"Arunachal Pradesh",1,3,1,"Behavioural Risk Transition","Behavioural Risk Transition",FALSE
+"Assam",2,1,2,"Undernutrition Transition","Undernutrition Transition",FALSE
+"Bihar",2,1,2,"Undernutrition Transition","Undernutrition Transition",FALSE
+"Chhattisgarh",2,1,2,"Undernutrition Transition","Undernutrition Transition",FALSE
+"Goa",3,2,3,"Advanced Health Transition","Advanced Health Transition",FALSE
+"Gujarat",2,1,2,"Undernutrition Transition","Undernutrition Transition",FALSE
+"Haryana",3,1,2,"Advanced Health Transition","Undernutrition Transition",TRUE
+"Himachal Pradesh",3,2,3,"Advanced Health Transition","Advanced Health Transition",FALSE
+"Jharkhand",2,1,2,"Undernutrition Transition","Undernutrition Transition",FALSE
+"Karnataka",3,2,3,"Advanced Health Transition","Advanced Health Transition",FALSE
+"Kerala",3,2,3,"Advanced Health Transition","Advanced Health Transition",FALSE
+"Madhya Pradesh",2,1,2,"Undernutrition Transition","Undernutrition Transition",FALSE
+"Maharashtra",3,1,2,"Advanced Health Transition","Undernutrition Transition",TRUE
+"Meghalaya",2,3,1,"Undernutrition Transition","Behavioural Risk Transition",TRUE
+"Mizoram",1,3,1,"Behavioural Risk Transition","Behavioural Risk Transition",FALSE
+"Nagaland",1,3,1,"Behavioural Risk Transition","Behavioural Risk Transition",FALSE
+"Odisha",2,1,2,"Undernutrition Transition","Undernutrition Transition",FALSE
+"Punjab",3,2,3,"Advanced Health Transition","Advanced Health Transition",FALSE
+"Rajasthan",2,1,2,"Undernutrition Transition","Undernutrition Transition",FALSE
+"Sikkim",1,2,3,"Behavioural Risk Transition","Advanced Health Transition",TRUE
+"Tamil Nadu",3,2,3,"Advanced Health Transition","Advanced Health Transition",FALSE
+"Telangana",3,2,3,"Advanced Health Transition","Advanced Health Transition",FALSE
+"Tripura",2,1,2,"Undernutrition Transition","Undernutrition Transition",FALSE
+"Uttar Pradesh",2,1,2,"Undernutrition Transition","Undernutrition Transition",FALSE
+"Uttarakhand",3,1,2,"Advanced Health Transition","Undernutrition Transition",TRUE
+"West Bengal",3,2,3,"Advanced Health Transition","Advanced Health Transition",FALSE
+"Andaman and Nicobar Islands",1,2,3,"Behavioural Risk Transition","Advanced Health Transition",TRUE
+"Chandigarh",3,2,3,"Advanced Health Transition","Advanced Health Transition",FALSE
+"Dadra and Nagar Haveli and Daman and Diu",2,1,2,"Undernutrition Transition","Undernutrition Transition",FALSE
+"Delhi",3,2,3,"Advanced Health Transition","Advanced Health Transition",FALSE
+"Jammu and Kashmir",3,2,3,"Advanced Health Transition","Advanced Health Transition",FALSE
+"Ladakh",3,2,3,"Advanced Health Transition","Advanced Health Transition",FALSE
+"Lakshadweep",3,2,3,"Advanced Health Transition","Advanced Health Transition",FALSE
+"Puducherry",3,2,3,"Advanced Health Transition","Advanced Health Transition",FALSE
